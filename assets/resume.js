@@ -12,9 +12,9 @@ var calm = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
   if(!document.fonts || !document.fonts.check) return;
   var probe = document.createElement('canvas').getContext('2d');
   probe.font = '700 64px Geist';
-  var normal = probe.measureText('Лисевський').width;
+  var normal = probe.measureText('Максим').width;
   probe.font = 'italic 700 64px Geist';
-  var ital = probe.measureText('Лисевський').width;
+  var ital = probe.measureText('Максим').width;
   // синтетический наклон не меняет метрики: ширина совпадает до пикселя
   if(Math.abs(normal - ital) < 0.5) document.documentElement.classList.add('no-italic');
 })();

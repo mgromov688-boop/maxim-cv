@@ -70,9 +70,9 @@ window.SITE_DICT = {
 "en": "Zoom presentations",
 "ru": "Zoom-презентации"
 },
-"© 2026 Максим Лисевський": {
-"en": "© 2026 Maxim Lisevskyi",
-"ru": "© 2026 Максим Лисевский"
+"© 2026 Максим": {
+"en": "© 2026 Maxim",
+"ru": "© 2026 Максим"
 },
 "«Як я працюю»": {
 "en": "“How I work”",
@@ -310,9 +310,9 @@ window.SITE_DICT = {
 "en": "Monitoring",
 "ru": "Контроль"
 },
-"Максим Лисевський — AI-розробник · керівник відділу продажів": {
-"en": "Maxim Lisevskyi — AI developer · head of sales",
-"ru": "Максим Лисевский — AI-разработчик · руководитель отдела продаж"
+"Максим — AI-розробник · керівник відділу продажів": {
+"en": "Maxim — AI developer · head of sales",
+"ru": "Максим — AI-разработчик · руководитель отдела продаж"
 },
 "Маркетинговий шар": {
 "en": "Marketing layer",
@@ -542,13 +542,13 @@ window.SITE_DICT = {
 "en": "Claude Code 101 certificate — Anthropic Academy",
 "ru": "Сертификат Claude Code 101 — Anthropic Academy"
 },
-"Сертифікат · можна перевірити": {
-"en": "Certificate · verifiable",
-"ru": "Сертификат · можно проверить"
+"Сертифікат": {
+"en": "Certificate",
+"ru": "Сертификат"
 },
-"Сертифікати Anthropic — не скриншот, а запис у реєстрі: посилання відкриває сторінку перевірки.": {
-"en": "The Anthropic certificates are registry records, not screenshots: each link opens its verification page.",
-"ru": "Сертификаты Anthropic — не скриншот, а запись в реестре: ссылка открывает страницу проверки."
+"Сертифікати Anthropic є в реєстрі. Посилання для перевірки надішлю на запит.": {
+"en": "The Anthropic certificates are in the registry. Verification links on request.",
+"ru": "Сертификаты Anthropic есть в реестре. Ссылку для проверки пришлю по запросу."
 },
 "Стек": {
 "en": "Stack",

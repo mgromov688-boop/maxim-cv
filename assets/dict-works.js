@@ -542,9 +542,9 @@ window.SITE_DICT = {
 "en": "Work",
 "ru": "Работы"
 },
-"Роботи — 9 кейсів · Максим Лисевський": {
-"en": "Work — 9 case studies · Maxim Lisevskyi",
-"ru": "Работы — 9 кейсов · Максим Лисевский"
+"Роботи — 9 кейсів · Максим": {
+"en": "Work — 9 case studies · Maxim",
+"ru": "Работы — 9 кейсов · Максим"
 },
 "Робочий контур розповзався по чатах: задачі, домовленості, цифри й рішення лежали в листуванні, і до кінця тижня ніхто не пам'ятав, що було в понеділок. Потрібна була система, яка збирає це сама й віддає зведення.": {
 "en": "The working loop was scattered across chats: tasks, agreements, numbers and decisions lived in message threads, and by the end of the week nobody remembered what happened on Monday. I needed a system that collects this on its own and delivers a summary.",

@@ -1,6 +1,6 @@
-# Максим Лисевський — сайт-резюме
+# Максим — сайт-резюме
 
-Живо: https://mgromov688-boop.github.io/maxim-portfolio-ua/
+Живо: https://mgromov688-boop.github.io/maxim-cv/
 
 Один сайт, дві сторінки:
 
