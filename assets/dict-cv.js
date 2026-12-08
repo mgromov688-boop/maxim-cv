@@ -2,6 +2,18 @@
 // Кейсы переведены из прежних языковых сборок, резюме — вручную.
 // Собирается i18n/build.py — руками не править.
 window.SITE_DICT = {
+"AUREUS · Нейромережі": {
+"en": "AUREUS · AI",
+"ru": "AUREUS · Нейросети"
+},
+"Авторський канал про прикладний AI": {
+"en": "My channel on applied AI",
+"ru": "Авторский канал о прикладном AI"
+},
+"AUREUS у соцмережах": {
+"en": "AUREUS on social media",
+"ru": "AUREUS в соцсетях"
+},
 ". Сам веду угоди — тому оцінюю роботу за заявками та закритими договорами, а не за виглядом демонстрації.": {
 "en": ". I close deals myself — so I judge the work by leads and signed contracts, not by how a demo looks.",
 "ru": ". Сам веду сделки — поэтому оцениваю работу по заявкам и закрытым договорам, а не по виду демонстрации."
@@ -30,9 +42,9 @@ window.SITE_DICT = {
 "en": "4 steps",
 "ru": "4 шага"
 },
-"9 зданих кейсів": {
-"en": "9 delivered cases",
-"ru": "9 сданных кейсов"
+"9 кейсів": {
+"en": "9 case studies",
+"ru": "9 кейсов"
 },
 "AI-агенти": {
 "en": "AI agents",
@@ -122,9 +134,9 @@ window.SITE_DICT = {
 "en": "Bots and integrations",
 "ru": "Боты и интеграции"
 },
-"Боти, лендінги, автоматизації, контент. Усе, що показано в розділі «Роботи», здано замовникам і працює. Це не навчальні проєкти. Щодня працюю в Claude Code і Cursor.": {
-"en": "Bots, landing pages, automations, content. Everything in the Work section was delivered to clients and is running. These are not training projects. I work in Claude Code and Cursor every day.",
-"ru": "Боты, лендинги, автоматизации, контент. Всё, что показано в разделе «Работы», сдано заказчикам и работает. Это не учебные проекты. Каждый день работаю в Claude Code и Cursor."
+"Боти, лендінги, автоматизації, контент. У розділі «Роботи» — сім проєктів для замовників і дві власні системи, якими користуюся сам. Це не навчальні проєкти. Щодня працюю в Claude Code і Cursor.": {
+"en": "Bots, landing pages, automations, content. The Work section has seven client projects and two systems of my own that I use myself. These are not training projects. I work in Claude Code and Cursor every day.",
+"ru": "Боты, лендинги, автоматизации, контент. В разделе «Работы» — семь проектов для заказчиков и две собственные системы, которыми пользуюсь сам. Это не учебные проекты. Каждый день работаю в Claude Code и Cursor."
 },
 "Веду відділ: план, воронка, CRM. Новачків навчаю та проводжу онбординг.": {
 "en": "I run the team: targets, pipeline, CRM. I train and onboard new hires.",
@@ -150,9 +162,9 @@ window.SITE_DICT = {
 "en": "Inputs, research, user behaviour. I look at how the problem is solved by those it already works for.",
 "ru": "Входные данные, исследование, поведенческие факторы. Смотрю, как задача решена у тех, у кого она уже работает."
 },
-"Вів угоди на чек від 4 000 € в CRM — від заявки до оплати. Заміщав керівника відділу: тримав план, розбирав цифри з командою, погоджував воронки з маркетингом, збирав офери. Підтягував нових менеджерів і допомагав їм закривати.": {
-"en": "Ran deals from €4,000 in the CRM — from enquiry to payment. Stood in for the head of department: held the plan, went through the numbers with the team, aligned funnels with marketing, put offers together. Brought new managers up to speed and helped them close.",
-"ru": "Вёл сделки на чек от 4 000 € в CRM — от заявки до оплаты. Замещал руководителя отдела: держал план, разбирал цифры с командой, согласовывал воронки с маркетингом, собирал оферы. Подтягивал новых менеджеров и помогал им закрывать."
+"Вів великі угоди в CRM — від заявки до оплати. Заміщав керівника відділу: тримав план, розбирав цифри з командою, погоджував воронки з маркетингом, збирав офери. Підтягував нових менеджерів і допомагав їм закривати.": {
+"en": "Ran large deals in the CRM — from enquiry to payment. Stood in for the head of department: held the plan, went through the numbers with the team, aligned funnels with marketing, put offers together. Brought new managers up to speed and helped them close.",
+"ru": "Вёл крупные сделки в CRM — от заявки до оплаты. Замещал руководителя отдела: держал план, разбирал цифры с командой, согласовывал воронки с маркетингом, собирал офферы. Подтягивал новых менеджеров и помогал им закрывать."
 },
 "Відео": {
 "en": "Video",
@@ -238,9 +250,9 @@ window.SITE_DICT = {
 "en": "I cover both jobs —",
 "ru": "Закрываю обе задачи —"
 },
-"Закриваю угоди на чек від 4 000 € — B2B і B2C, телефоном і на Zoom.": {
-"en": "I close deals from €4,000 — B2B and B2C, by phone and on Zoom.",
-"ru": "Закрываю сделки на чек от 4 000 € — B2B и B2C, по телефону и на Zoom."
+"Закриваю великі угоди — B2B і B2C, телефоном і на Zoom.": {
+"en": "I close large deals — B2B and B2C, by phone and on Zoom.",
+"ru": "Закрываю крупные сделки — B2B и B2C, по телефону и на Zoom."
 },
 "Закриття": {
 "en": "Closing",
@@ -530,9 +542,9 @@ window.SITE_DICT = {
 "en": "Sites, bots, automations, AI agents",
 "ru": "Сайты, боты, автоматизации, AI-агенты"
 },
-"Серйозно — це коли продукт працює у замовника. Дев'ять кейсів здано, AI-система відділу продажів працює щодня. Кожну збірку перевіряю на живій адресі: як вантажиться, як поводиться на телефоні, чи не зламалося щось після правок. Дані клієнтів обробляю локально, версії зберігаю і будь-коли можу відкотитися назад.": {
-"en": "Serious means the product runs at the client's. Nine cases delivered; the sales-team AI system runs every day. I check every build on the live address: how it loads, how it behaves on a phone, whether an edit broke something. Client data is processed locally, versions are kept, and I can roll back at any point.",
-"ru": "Серьёзно — это когда продукт работает у заказчика. Девять кейсов сдано, AI-система отдела продаж работает каждый день. Каждую сборку проверяю на живом адресе: как грузится, как ведёт себя на телефоне, не сломалось ли что-то после правок. Данные клиентов обрабатываю локально, версии храню и в любой момент могу откатиться назад."
+"Серйозно — це коли продукт працює у замовника. Сім проєктів здано замовникам, AI-система відділу продажів працює щодня. Кожну збірку перевіряю на живій адресі: як вантажиться, як поводиться на телефоні, чи не зламалося щось після правок. Дані клієнтів обробляю локально, версії зберігаю і будь-коли можу відкотитися назад.": {
+"en": "Serious means the product runs at the client's. Seven projects delivered to clients; the sales-team AI system runs every day. I check every build on the live address: how it loads, how it behaves on a phone, whether an edit broke something. Client data is processed locally, versions are kept, and I can roll back at any point.",
+"ru": "Серьёзно — это когда продукт работает у заказчика. Семь проектов сдано заказчикам, AI-система отдела продаж работает каждый день. Каждую сборку проверяю на живом адресе: как грузится, как ведёт себя на телефоне, не сломалось ли что-то после правок. Данные клиентов обрабатываю локально, версии храню и в любой момент могу откатиться назад."
 },
 "Сертифікат Claude 101 — Anthropic Academy": {
 "en": "Claude 101 certificate — Anthropic Academy",
@@ -870,9 +882,9 @@ window.SITE_DICT = {
 "en": "triggers",
 "ru": "триггеры"
 },
-"у замовника": {
-"en": "is with a client",
-"ru": "у заказчика"
+"з реальної роботи": {
+"en": "comes from real work",
+"ru": "из реальной работы"
 },
 "утримання": {
 "en": "retention",
@@ -942,9 +954,9 @@ window.SITE_DICT = {
 "en": "iterations",
 "ru": "итерации"
 },
-"— виручка за сезон": {
-"en": "— revenue for the season",
-"ru": "— выручка за сезон"
+"— виручка відділу за сезон": {
+"en": "— team revenue for the season",
+"ru": "— выручка отдела за сезон"
 },
 "— воронка за період": {
 "en": "— pipeline for the period",

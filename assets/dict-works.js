@@ -108,7 +108,7 @@ window.SITE_DICT = {
 },
 "Ідея знака": {
 "en": "The idea",
-"ru": "Что собрал"
+"ru": "Идея знака"
 },
 "Інтерактивна таблиця тарифів": {
 "en": "Interactive pricing table",
@@ -140,7 +140,7 @@ window.SITE_DICT = {
 },
 "Айдентика тревел-бренду: знак, який летить": {
 "en": "Travel brand identity: a mark that takes off",
-"ru": "Персональное КП под конкретного клиента, а не шаблон"
+"ru": "Айдентика тревел-бренда: знак, который летит"
 },
 "Анімації на скролі в першій збірці спрацьовували на телефоні ривками через важкі тіні. Прибрав тіні на користь градієнтів і перевів появу блоків на спостерігач перетинів — прокрутка стала рівною.": {
 "en": "Scroll animations in the first build stuttered on phones because of heavy shadows. I replaced the shadows with gradients and moved block reveals onto an intersection observer — scrolling became smooth.",
@@ -164,11 +164,11 @@ window.SITE_DICT = {
 },
 "Ведуча travel-програми та фотографка. Два різні напрями, які треба було зібрати в один упізнаваний знак: зйомки й авторські маршрути. Вимога проста на словах і складна у виконанні — «щоб читалося і на аватарці, і на футболці».": {
 "en": "A travel show host and photographer. Two different directions that had to come together in one recognisable mark: shoots and self-designed routes. The requirement was simple to state and hard to execute — \"it has to read both on an avatar and on a t-shirt\".",
-"ru": "Эксперт по выходу на зарубежные площадки продавал сложную услугу: клиент не понимал, за что платит и что получит на выходе. Предложения делались вручную под каждого — по дню на штуку, и всё равно каждое второе уходило в тишину."
+"ru": "Ведущая travel-программы и фотограф. Два разных направления, которые нужно было собрать в один узнаваемый знак: съёмки и авторские маршруты. Требование простое на словах и сложное в исполнении — «чтобы читалось и на аватарке, и на футболке»."
 },
 "Ведуча тревел-програми та фотографка. Потрібна була айдентика, що поєднає два напрями в один упізнаваний знак.": {
 "en": "A travel-show host who also shoots photography. The identity had to fold two directions into one recognisable mark.",
-"ru": "Каждое предложение собиралось под ситуацию заказчика: его цифры, его рынок, его следующий шаг."
+"ru": "Ведущая тревел-программы и фотограф. Нужна была айдентика, которая соединит два направления в один узнаваемый знак."
 },
 "Вести чотири майданчики — Telegram, YouTube, TikTok, Instagram — силами однієї людини, без окремого SMM-спеціаліста. І не перетворювати це на роботу «публікувати заради публікацій»: матеріал має йти з реальної практики.": {
 "en": "Run four platforms — Telegram, YouTube, TikTok, Instagram — with one person and no dedicated social media manager. And not turn it into posting for the sake of posting: the material has to come from real work.",
@@ -226,9 +226,9 @@ window.SITE_DICT = {
 "en": "Where it broke",
 "ru": "Где споткнулся"
 },
-"Дев'ять проєктів, зданих замовникам.": {
-"en": "Nine projects delivered to clients.",
-"ru": "Девять проектов, сданных заказчикам."
+"Сім проєктів для замовників і дві власні системи.": {
+"en": "Seven client projects and two systems of my own.",
+"ru": "Семь проектов для заказчиков и две собственные системы."
 },
 "Дзвінки розшифровуються локально, на моїй машині. Записи розмов з клієнтами не йдуть у жоден хмарний сервіс: для відділу продажів це було умовою.": {
 "en": "Calls are transcribed locally, on my own machine. Recordings of client conversations never go to any cloud service, which was the sales team's condition.",
@@ -302,13 +302,13 @@ window.SITE_DICT = {
 "en": "A friend asked for a page that would not look like the fortieth CV in the stack.",
 "ru": "Знакомый попросил страницу, которая не выглядит как ещё одно резюме в стопке из сорока."
 },
-"Зроблено і здано замовникам": {
-"en": "Built and delivered to clients",
-"ru": "Сделано и сдано заказчикам"
+"Для замовників і для власної роботи": {
+"en": "For clients and for my own work",
+"ru": "Для заказчиков и для своей работы"
 },
 "КП для партнерської програми виробника обладнання": {
 "en": "A deck for an equipment maker's partner programme",
-"ru": "КП для партнёрской программы производителя"
+"ru": "КП для партнёрской программы производителя оборудования"
 },
 "Калькулятор у 2 кроки": {
 "en": "Two-step price calculator",
@@ -360,7 +360,7 @@ window.SITE_DICT = {
 },
 "Логотип і бренд-пакет": {
 "en": "Logo and brand package",
-"ru": "Коммерческое предложение"
+"ru": "Логотип и бренд-пакет"
 },
 "Локальна розшифровка": {
 "en": "Local transcription",
@@ -392,7 +392,7 @@ window.SITE_DICT = {
 },
 "Монограма FN і лінія маршруту, що завершується літаком: шлях, який триває. Лінія існує у двох характерах — суцільна для строгих носіїв і пунктирна для легких, щоб знак не виглядав однаково нудно всюди.": {
 "en": "An FN monogram and a route line ending in a plane: a path that continues. The line exists in two characters — solid for formal carriers, dotted for light ones — so the mark doesn't look equally flat everywhere.",
-"ru": "Структура ведёт от «где вы сейчас» через «почему именно вам это подходит» к полной картине вложений. Суммы называются до старта, а не после подписания: отдельный разворот показывает, что входит в работу, а что оплачивается отдельно."
+"ru": "Монограмма FN и линия маршрута, которая заканчивается самолётом: путь, который продолжается. Линия существует в двух характерах — сплошная для строгих носителей и пунктирная для лёгких, чтобы знак не выглядел одинаково скучно везде."
 },
 "На зв'язку": {
 "en": "Available",
@@ -472,7 +472,7 @@ window.SITE_DICT = {
 },
 "Перші версії лінії ламалися на малому розмірі: на аватарці 32 пікселі літак перетворювався на пляму, а монограма злипалася. Довелося перемалювати знак не як зменшену копію, а як окрему версію зі спрощеною лінією — так знак лишається упізнаваним на будь-якому носії.": {
 "en": "The first versions of the line fell apart at small sizes: at 32 pixels the plane turned into a smudge and the monogram fused together. The mark had to be redrawn not as a scaled-down copy but as a separate version with a simplified line — that's what keeps it recognisable on any carrier.",
-"ru": "Вторая ошибка была в шаблонной оговорке про возможную корректировку цены — она дважды противоречила расчётам в самом документе. Теперь любая вилка сверяется с цифрами внутри до отправки."
+"ru": "Первые версии линии ломались на малом размере: на аватарке 32 пикселя самолёт превращался в пятно, а монограмма слипалась. Пришлось перерисовать знак не как уменьшенную копию, а как отдельную версию с упрощённой линией — так знак остаётся узнаваемым на любом носителе."
 },
 "Питання": {
 "en": "Questions",
@@ -492,7 +492,7 @@ window.SITE_DICT = {
 },
 "Правки в межах задачі включені. Логіку сторінки або системи показую до збірки — на цьому етапі міняти дешево.": {
 "en": "Revisions within the agreed scope are included. I show the logic of the page or system before building it — that is when changes are cheap.",
-"ru": "Правки в рамках задачи включены. Логику страницы или системы показываю до сборки — на этом этапе менять дёшево, и до кода мы уже согласны."
+"ru": "Правки в рамках задачи включены. Логику страницы или системы показываю до сборки — на этом этапе менять дёшево."
 },
 "Працює в мене щодня. На ньому я й перевіряю те, що потім пропоную замовникам: якщо конструкція не витримує моє власне навантаження, клієнту її показувати нема чого.": {
 "en": "It runs for me every day. It is also where I test what I later offer to clients: if the build cannot take my own load, there is no point showing it to anyone.",
@@ -700,7 +700,7 @@ window.SITE_DICT = {
 },
 "вектор і криві": {
 "en": "vector and curves",
-"ru": "вёрстка в HTML"
+"ru": "вектор и кривые"
 },
 "верстка в HTML": {
 "en": "HTML layout",
@@ -784,7 +784,7 @@ window.SITE_DICT = {
 },
 "палітра та типографіка": {
 "en": "palette and type",
-"ru": "печать в PDF"
+"ru": "палитра и типографика"
 },
 "пошук по базі знань": {
 "en": "knowledge-base retrieval",
@@ -792,7 +792,7 @@ window.SITE_DICT = {
 },
 "преміум-носії": {
 "en": "premium collateral",
-"ru": "типографика"
+"ru": "премиум-носители"
 },
 "продажі · інструменти · фінанси": {
 "en": "sales · tools · finance",
@@ -800,7 +800,7 @@ window.SITE_DICT = {
 },
 "підготовка до друку": {
 "en": "print preparation",
-"ru": "конвейер сборки"
+"ru": "подготовка к печати"
 },
 "реальні задачі дня": {
 "en": "actual tasks of the day",
@@ -812,7 +812,7 @@ window.SITE_DICT = {
 },
 "робота з даними": {
 "en": "data design",
-"ru": "работа с фото"
+"ru": "работа с данными"
 },
 "розкадровка": {
 "en": "storyboard",
